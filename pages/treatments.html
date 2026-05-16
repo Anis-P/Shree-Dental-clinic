@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Treatments | Shree Dental Clinic - Karjat</title>
+    <meta name="description" content="Explore detailed dental treatments at Shree Dental Clinic Karjat. Root Canal, Teeth Whitening, Implants, Braces, Smile Designing by Dr. Sanket Bhoge.">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <style>
+        :root { --primary-blue: #0a2463; --accent-cyan: #06b6d4; --accent-teal: #14b8a6; --light-blue: #3b82f6; --soft-blue: #dbeafe; --white: #ffffff; --light-gray: #f1f5f9; --text-dark: #1e293b; --text-gray: #64748b; --gradient-primary: linear-gradient(135deg, #0a2463 0%, #1e3a8a 50%, #2563eb 100%); --gradient-hero: linear-gradient(135deg, #0a2463 0%, #1e40af 60%, #3b82f6 100%); --gradient-accent: linear-gradient(135deg, #06b6d4 0%, #14b8a6 100%); --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1); --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1); --shadow-xl: 0 20px 25px -5px rgba(0,0,0,0.1); --radius-md: 12px; --radius-lg: 20px; }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; color: var(--text-dark); background: var(--white); line-height: 1.6; overflow-x: hidden; }
+        h1,h2,h3,h4 { font-weight: 700; line-height: 1.2; }
+        p { font-size: 1rem; line-height: 1.7; color: var(--text-gray); }
+        a { text-decoration: none; color: inherit; transition: all 0.2s ease; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+        .section-padding { padding: 80px 0; }
+        @media (min-width:768px) { .section-padding { padding: 120px 0; } }
+
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 32px; font-family: 'Poppins', sans-serif; font-size: 1rem; font-weight: 600; border-radius: 30px; cursor: pointer; transition: all 0.3s ease; border: none; text-decoration: none; }
+        .btn-primary { background: linear-gradient(135deg, #84cc16 0%, #65a30d 100%); color: white; box-shadow: 0 4px 15px rgba(132,204,22,0.4); }
+        .btn-primary:hover { transform: translateY(-3px); }
+        .btn-secondary { background: white; color: var(--primary-blue); border: 2px solid var(--primary-blue); }
+        .btn-secondary:hover { background: var(--primary-blue); color: white; transform: translateY(-3px); }
+
+        /* Nav */
+        .navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 15px 0; background: rgba(255,255,255,0.98); backdrop-filter: blur(20px); box-shadow: var(--shadow-md); }
+        .navbar .container { display: flex; align-items: center; justify-content: space-between; }
+        .navbar-brand { display: flex; align-items: center; gap: 12px; }
+        .navbar-logo { width: 45px; height: 45px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.3rem; }
+        .navbar-brand-text { display: flex; flex-direction: column; }
+        .brand-name { font-size: 1.2rem; font-weight: 700; color: var(--primary-blue); }
+        .brand-tagline { font-size: 0.7rem; color: #94a3b8; }
+        .nav-menu { display: flex; align-items: center; gap: 8px; }
+        .nav-link { padding: 8px 16px; font-size: 0.95rem; font-weight: 500; color: var(--text-dark); border-radius: 8px; }
+        .nav-link:hover, .nav-link.active { color: var(--accent-cyan); background: rgba(6,182,212,0.1); }
+        .nav-cta { margin-left: 12px; }
+        .mobile-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; z-index: 1001; }
+        .mobile-toggle span { width: 25px; height: 2.5px; background: var(--text-dark); border-radius: 2px; }
+        .mobile-menu { display: none; position: fixed; inset: 0; background: rgba(10,36,99,0.98); z-index: 999; padding: 100px 30px 30px; opacity: 0; visibility: hidden; transition: all 0.3s ease; }
+        .mobile-menu.active { opacity: 1; visibility: visible; }
+        .mobile-menu .nav-link { display: block; padding: 15px 0; font-size: 1.1rem; color: white; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        @media(max-width:1024px) { .nav-menu { display: none; } .mobile-toggle { display: flex; } .mobile-menu { display: block; } }
+
+        .page-header { background: var(--gradient-hero); padding: 140px 0 80px; text-align: center; position: relative; overflow: hidden; }
+        .page-header::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle at 20% 80%, rgba(6,182,212,0.15) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(59,130,246,0.15) 0%, transparent 50%); }
+        .page-header h1 { color: white; margin-bottom: 16px; }
+        .breadcrumb { display: flex; align-items: center; justify-content: center; gap: 10px; color: rgba(255,255,255,0.7); font-size: 0.95rem; }
+        .breadcrumb a { color: rgba(255,255,255,0.7); }
+        .breadcrumb a:hover { color: var(--accent-cyan); }
+        .breadcrumb .current { color: var(--accent-cyan); }
+
+        .section-subtitle { display: inline-block; font-size: 0.9rem; font-weight: 600; color: var(--accent-cyan); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; }
+        .section-title { margin-bottom: 16px; position: relative; }
+        .section-title::after { content: ''; display: block; width: 60px; height: 4px; background: var(--gradient-accent); border-radius: 2px; margin: 16px auto 0; }
+        .section-desc { max-width: 650px; margin: 0 auto; font-size: 1.05rem; }
+        .section-header { text-align: center; margin-bottom: 60px; }
+
+        /* Treatment Grid */
+        .treatments-section { background: var(--light-gray); }
+        .treatment-grid { display: grid; grid-template-columns: 1fr; gap: 28px; }
+        @media(min-width:768px) { .treatment-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(min-width:1024px) { .treatment-grid { grid-template-columns: repeat(3, 1fr); } }
+
+        .treatment-card { background: white; border-radius: var(--radius-lg); overflow: hidden; transition: all 0.3s ease; box-shadow: var(--shadow-md); }
+        .treatment-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-xl); }
+        .treatment-img { height: 200px; background: var(--gradient-accent); position: relative; overflow: hidden; }
+        .treatment-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+        .treatment-card:hover .treatment-img img { transform: scale(1.08); }
+        .treatment-tag { position: absolute; top: 14px; left: 14px; background: var(--accent-cyan); color: white; padding: 5px 14px; border-radius: 20px; font-size: 0.78rem; font-weight: 600; }
+        .treatment-body { padding: 26px; }
+        .treatment-title { font-size: 1.2rem; margin-bottom: 10px; }
+        .treatment-desc { font-size: 0.92rem; margin-bottom: 18px; line-height: 1.6; }
+        .treatment-features { margin-bottom: 18px; }
+        .treatment-feature { display: flex; align-items: center; gap: 8px; font-size: 0.88rem; color: var(--text-gray); margin-bottom: 6px; }
+        .treatment-feature i { color: var(--success-green, #22c55e); font-size: 0.75rem; }
+        .treatment-link { display: inline-flex; align-items: center; gap: 8px; color: var(--accent-cyan); font-weight: 600; font-size: 0.92rem; }
+        .treatment-link:hover { gap: 12px; }
+
+        /* CTA */
+        .cta-section { background: var(--gradient-hero); padding: 80px 0; text-align: center; }
+        .cta-section .section-title { color: white; }
+        .cta-section .section-title::after { background: var(--accent-cyan); }
+        .cta-section .section-desc { color: rgba(255,255,255,0.85); max-width: 600px; margin: 0 auto 36px; }
+        .cta-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+
+        /* Footer */
+        .footer { background: #0a1628; color: white; padding: 70px 0 0; }
+        .footer-grid { display: grid; grid-template-columns: 1fr; gap: 40px; padding-bottom: 50px; }
+        @media(min-width:600px) { .footer-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(min-width:1024px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr 1.5fr; } }
+        .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+        .footer-logo { width: 48px; height: 48px; background: var(--gradient-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+        .footer-brand-name { font-size: 1.3rem; font-weight: 700; }
+        .footer-about { color: rgba(255,255,255,0.7); font-size: 0.95rem; line-height: 1.7; margin-bottom: 24px; }
+        .footer-social { display: flex; gap: 12px; }
+        .social-link { width: 42px; height: 42px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1rem; transition: all 0.3s ease; }
+        .social-link:hover { background: var(--accent-cyan); }
+        .footer-title { font-size: 1.1rem; font-weight: 600; margin-bottom: 24px; color: white; position: relative; padding-bottom: 12px; }
+        .footer-title::after { content: ''; position: absolute; bottom: 0; left: 0; width: 40px; height: 3px; background: var(--accent-cyan); border-radius: 2px; }
+        .footer-links li { margin-bottom: 12px; }
+        .footer-links a { color: rgba(255,255,255,0.7); font-size: 0.93rem; display: flex; align-items: center; gap: 8px; }
+        .footer-links a:hover { color: var(--accent-cyan); padding-left: 5px; }
+        .footer-contact-item { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 18px; }
+        .footer-contact-icon { width: 40px; height: 40px; background: rgba(6,182,212,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--accent-cyan); font-size: 0.9rem; flex-shrink: 0; }
+        .footer-contact-text { color: rgba(255,255,255,0.7); font-size: 0.93rem; }
+        .footer-contact-text a { color: var(--accent-cyan); font-weight: 500; }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding: 24px 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+        .footer-copyright { color: rgba(255,255,255,0.6); font-size: 0.9rem; }
+        .footer-bottom-links { display: flex; gap: 24px; }
+        .footer-bottom-links a { color: rgba(255,255,255,0.6); font-size: 0.9rem; }
+        .footer-bottom-links a:hover { color: var(--accent-cyan); }
+
+        .whatsapp-float { position: fixed; bottom: 24px; right: 24px; z-index: 9999; }
+        .whatsapp-float-btn { width: 62px; height: 62px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.8rem; box-shadow: 0 4px 20px rgba(37,211,102,0.5); cursor: pointer; transition: all 0.3s ease; animation: wp 2s infinite; border: none; text-decoration: none; }
+        @keyframes wp { 50% { box-shadow: 0 4px 30px rgba(37,211,102,0.8), 0 0 0 15px rgba(37,211,102,0.1); } }
+        .whatsapp-float-btn:hover { transform: scale(1.1); }
+        .back-to-top { position: fixed; bottom: 96px; right: 28px; width: 46px; height: 46px; background: var(--primary-blue); color: white; border: none; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; cursor: pointer; opacity: 0; visibility: hidden; transition: all 0.3s ease; z-index: 999; }
+        .back-to-top.visible { opacity: 1; visibility: visible; }
+        .back-to-top:hover { background: var(--accent-cyan); }
+    </style>
+</head>
+<body>
+    <nav class="navbar"><div class="container"><a href="../index.html" class="navbar-brand"><div class="navbar-logo"><i class="fas fa-tooth"></i></div><div class="navbar-brand-text"><span class="brand-name">Shree Dental</span><span class="brand-tagline">Karjat | Dr. Sanket Bhoge</span></div></a><ul class="nav-menu"><li><a href="../index.html" class="nav-link">Home</a></li><li><a href="about.html" class="nav-link">About</a></li><li><a href="services.html" class="nav-link">Services</a></li><li><a href="treatments.html" class="nav-link active">Treatments</a></li><li><a href="gallery.html" class="nav-link">Gallery</a></li><li><a href="testimonials.html" class="nav-link">Testimonials</a></li><li><a href="blog.html" class="nav-link">Blog</a></li><li><a href="contact.html" class="nav-link">Contact</a></li><li class="nav-cta"><a href="contact.html" class="btn btn-primary btn-sm">Book Now</a></li></ul><div class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></div></div><div class="mobile-menu" id="mobileMenu"><a href="../index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a><a href="treatments.html" class="nav-link active">Treatments</a><a href="gallery.html" class="nav-link">Gallery</a><a href="testimonials.html" class="nav-link">Testimonials</a><a href="blog.html" class="nav-link">Blog</a><a href="contact.html" class="nav-link">Contact</a><a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:20px;">Book Now</a></div></nav>
+
+    <section class="page-header"><div class="container page-header-content"><h1 data-aos="fade-up">Dental Treatments</h1><div class="breadcrumb" data-aos="fade-up" data-aos-delay="100"><a href="../index.html">Home</a> <i class="fas fa-chevron-right"></i> <span class="current">Treatments</span></div></div></section>
+
+    <section class="treatments-section section-padding"><div class="container"><div class="section-header" data-aos="fade-up"><span class="section-subtitle">Our Expertise</span><h2 class="section-title">Specialized Dental Treatments</h2><p class="section-desc">Explore our specialized dental treatments performed with precision and care by Dr. Sanket Bhoge.</p></div><div class="treatment-grid">
+
+        <div class="treatment-card" data-aos="fade-up" data-aos-delay="0"><div class="treatment-img"><img src="../assets/images/dental-implants.jpg" alt="Dental Implants"><span class="treatment-tag">Popular</span></div><div class="treatment-body"><h3 class="treatment-title">Dental Implants</h3><p class="treatment-desc">Permanent tooth replacement using titanium implants that look and function like natural teeth.</p><div class="treatment-features"><div class="treatment-feature"><i class="fas fa-check"></i> Long-lasting solution</div><div class="treatment-feature"><i class="fas fa-check"></i> Natural appearance</div><div class="treatment-feature"><i class="fas fa-check"></i> No bone loss</div></div><a href="dental-implants.html" class="treatment-link">Learn More <i class="fas fa-arrow-right"></i></a></div></div>
+
+        <div class="treatment-card" data-aos="fade-up" data-aos-delay="100"><div class="treatment-img"><img src="../assets/images/teeth-whitening.jpg" alt="Teeth Whitening"></div><div class="treatment-body"><h3 class="treatment-title">Teeth Whitening</h3><p class="treatment-desc">Professional whitening treatments for a brighter, more confident smile in just one visit.</p><div class="treatment-features"><div class="treatment-feature"><i class="fas fa-check"></i> Immediate results</div><div class="treatment-feature"><i class="fas fa-check"></i> Safe procedure</div><div class="treatment-feature"><i class="fas fa-check"></i> Long-lasting brightness</div></div><a href="teeth-whitening.html" class="treatment-link">Learn More <i class="fas fa-arrow-right"></i></a></div></div>
+
+        <div class="treatment-card" data-aos="fade-up" data-aos-delay="200"><div class="treatment-img" style="background:linear-gradient(135deg,#1e3a8a,#3b82f6)"><div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:4rem;color:white;"><i class="fas fa-syringe"></i></div></div><div class="treatment-body"><h3 class="treatment-title">Root Canal Treatment</h3><p class="treatment-desc">Painless root canal therapy to save infected or damaged teeth effectively.</p><div class="treatment-features"><div class="treatment-feature"><i class="fas fa-check"></i> Virtually painless</div><div class="treatment-feature"><i class="fas fa-check"></i> Saves natural tooth</div><div class="treatment-feature"><i class="fas fa-check"></i> Quick recovery</div></div><a href="root-canal.html" class="treatment-link">Learn More <i class="fas fa-arrow-right"></i></a></div></div>
+
+        <div class="treatment-card" data-aos="fade-up" data-aos-delay="300"><div class="treatment-img" style="background:linear-gradient(135deg,#06b6d4,#14b8a6)"><div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:4rem;color:white;"><i class="fas fa-teeth"></i></div></div><div class="treatment-body"><h3 class="treatment-title">Braces & Aligners</h3><p class="treatment-desc">Modern orthodontic solutions including clear aligners for straighter teeth.</p><div class="treatment-features"><div class="treatment-feature"><i class="fas fa-check"></i> Invisible options available</div><div class="treatment-feature"><i class="fas fa-check"></i> Customized treatment</div><div class class="treatment-feature"><i class="fas fa-check"></i> Proven results</div></div><a href="braces-aligners.html" class="treatment-link">Learn More <i class="fas fa-arrow-right"></i></a></div></div>
+
+        <div class="treatment-card" data-aos="fade-up" data-aos-delay="400"><div class="treatment-img" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)"><div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:4rem;color:white;"><i class="fas fa-smile-beam"></i></div></div><div class="treatment-body"><h3 class="treatment-title">Smile Designing</h3><p class="treatment-desc">Complete smile makeover combining multiple cosmetic procedures for stunning results.</p><div class="treatment-features"><div class="treatment-feature"><i class="fas fa-check"></i> Digital smile preview</div><div class="treatment-feature"><i class="fas fa-check"></i> Personalized approach</div><div class="treatment-feature"><i class="fas fa-check"></i> Natural-looking results</div></div><a href="smile-designing.html" class="treatment-link">Learn More <i class="fas fa-arrow-right"></i></a></div></div>
+
+        <div class="treatment-card" data-aos="fade-up" data-aos-delay="500"><div class="treatment-img"><img src="../assets/images/pediatric-dentistry.jpg" alt="Pediatric Dentistry"><span class="treatment-tag">For Kids</span></div><div class="treatment-body"><h3 class="treatment-title">Pediatric Dentistry</h3><p class="treatment-desc">Gentle, child-friendly dental care to make visits fun and comfortable for children.</p><div class="treatment-features"><div class="treatment-feature"><i class="fas fa-check"></i> Kid-friendly environment</div><div class="treatment-feature"><i class="fas fa-check"></i> Gentle approach</div><div class="treatment-feature"><i class="fas fa-check"></i> Preventive focus</div></div><a href="contact.html" class="treatment-link">Book Consultation <i class="fas fa-arrow-right"></i></a></div></div>
+
+    </div></div></section>
+
+    <section class="cta-section"><div class="container" data-aos="zoom-in"><span class="section-subtitle">Ready to Start?</span><h2 class="section-title">Schedule Your Treatment Today</h2><p class="section-desc">Get expert dental care from Dr. Sanket Bhoge. Book your consultation now!</p><div class="cta-buttons"><a href="contact.html" class="btn btn-primary btn-lg"><i class="fas fa-calendar-check"></i> Book Appointment</a><a href="https://wa.me/917219826001" target="_blank" class="btn btn-secondary btn-lg" style="background:#25D366;color:white;border-color:#25D366;"><i class="fab fa-whatsapp"></i> WhatsApp Us</a></div></div></section>
+
+    <footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-about-col"><div class="footer-brand"><div class="footer-logo"><i class="fas fa-tooth"></i></div><span class="footer-brand-name">Shree Dental Clinic</span></div><p class="footer-about">Your trusted partner for comprehensive dental care in Karjat. Led by Dr. Sanket Bhoge.</p><div class="footer-social"><a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-link"><i class="fab fa-instagram"></i></a><a href="#" class="social-link"><i class="fab fa-youtube"></i></a><a href="https://wa.me/917219826001" class="social-link"><i class="fab fa-whatsapp"></i></a></div></div><div class="footer-links-col"><h4 class="footer-title">Quick Links</h4><ul class="footer-links"><li><a href="../index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="treatments.html">Treatments</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="footer-services-col"><h4 class="footer-title">Services</h4><ul class="footer-links"><li><a href="root-canal.html">Root Canal</a></li><li><a href="teeth-whitening.html">Teeth Whitening</a></li><li><a href="dental-implants.html">Implants</a></li><li><a href="braces-aligners.html">Braces & Aligners</a></li><li><a href="smile-designing.html">Smile Designing</a></li></ul></div><div class="footer-contact-col"><h4 class="footer-title">Contact</h4><div class="footer-contact-item"><div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div><p class="footer-contact-text">Karjat, Raigad, Maharashtra 410201</p></div><div class="footer-contact-item"><div class="footer-contact-icon"><i class="fas fa-phone"></i></div><p class="footer-contact-text"><a href="tel:7219826001">7219826001</a></p></div><div class="footer-contact-item"><div class="footer-contact-icon"><i class="fab fa-whatsapp"></i></div><p class="footer-contact-text"><a href="https://wa.me/917219826001">WhatsApp: 7219826001</a></p></div></div></div><div class="footer-bottom"><p class="footer-copyright">&copy; 2024 Shree Dental Clinic. All Rights Reserved.</p><div class="footer-bottom-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-conditions.html">Terms</a></div></div></div></footer>
+
+    <div class="whatsapp-float"><a href="https://wa.me/917219826001?text=Hello%20Shree%20Dental%2C%20I%20want%20to%20know%20about%20treatments." target="_blank" class="whatsapp-float-btn"><i class="fab fa-whatsapp"></i></a></div>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>AOS.init({duration:800,easing:'ease-out',once:true});const mt=document.getElementById('mobileToggle');const mm=document.getElementById('mobileMenu');mt.addEventListener('click',()=>{mm.classList.toggle('active');const s=mt.querySelectorAll('span');if(mm.classList.contains('active')){s[0].style.transform='rotate(45deg) translate(5px,5px)';s[1].style.opacity='0';s[2].style.transform='rotate(-45deg) translate(5px,-5px)';}else{s.forEach(x=>x.style.transform='none');s[1].style.opacity='1';}});document.querySelectorAll('.mobile-menu .nav-link').forEach(l=>l.addEventListener('click',()=>mm.classList.remove('active')));const bt=document.getElementById('backToTop');window.addEventListener('scroll',()=>bt.classList.toggle('visible',window.scrollY>500));bt.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));</script>
+</body>
+</html>

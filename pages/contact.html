@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Shree Dental Clinic - Karjat</title>
+    <meta name="description" content="Contact Shree Dental Clinic Karjat for appointments. Call 7219826001 or WhatsApp for booking. Visit us at Karjat, Raigad. Dr. Sanket Bhoge.">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <style>
+        :root { --primary-blue: #0a2463; --secondary-blue: #1e3a8a; --accent-cyan: #06b6d4; --accent-teal: #14b8a6; --light-blue: #3b82f6; --soft-blue: #dbeafe; --primary-white: #ffffff; --off-white: #f8fafc; --light-gray: #f1f5f9; --text-dark: #1e293b; --text-gray: #64748b; --text-light: #94a3b8; --success-green: #22c55e; --gradient-primary: linear-gradient(135deg, #0a2463 0%, #1e3a8a 50%, #2563eb 100%); --gradient-hero: linear-gradient(135deg, #0a2463 0%, #1e40af 60%, #3b82f6 100%); --gradient-accent: linear-gradient(135deg, #06b6d4 0%, #14b8a6 100%); --shadow-sm: 0 1px 2px rgba(0,0,0,0.05); --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1); --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1); --shadow-xl: 0 20px 25px -5px rgba(0,0,0,0.1); --border-radius-sm: 8px; --border-radius-md: 12px; --border-radius-lg: 20px; --border-radius-xl: 30px; }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; color: var(--text-dark); background-color: var(--primary-white); line-height: 1.6; overflow-x: hidden; }
+        h1,h2,h3,h4,h5,h6 { font-weight: 700; line-height: 1.2; color: var(--text-dark); }
+        p { font-size: 1rem; line-height: 1.7; color: var(--text-gray); }
+        a { text-decoration: none; color: inherit; transition: all 0.2s ease; }
+        img { max-width: 100%; height: auto; display: block; }
+        ul { list-style: none; }
+        .container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+        .section-padding { padding: 80px 0; }
+        @media (min-width: 768px) { .section-padding { padding: 120px 0; } }
+
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 32px; font-family: 'Poppins', sans-serif; font-size: 1rem; font-weight: 600; border-radius: 30px; cursor: pointer; transition: all 0.3s ease; border: none; outline: none; text-decoration: none; }
+        .btn-primary { background: linear-gradient(135deg, #84cc16 0%, #65a30d 100%); color: white; box-shadow: 0 4px 15px rgba(132,204,22,0.4); }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(132,204,22,0.5); }
+        .btn-whatsapp { background: linear-gradient(135deg, #25D366 0%, #128C7E 100%); color: white; box-shadow: 0 4px 15px rgba(37,211,102,0.4); }
+        .btn-whatsapp:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(37,211,102,0.5); }
+
+        /* Navigation */
+        .navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 15px 0; background: rgba(255,255,255,0.98); backdrop-filter: blur(20px); box-shadow: var(--shadow-md); }
+        .navbar .container { display: flex; align-items: center; justify-content: space-between; }
+        .navbar-brand { display: flex; align-items: center; gap: 12px; }
+        .navbar-logo { width: 45px; height: 45px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.3rem; }
+        .navbar-brand-text { display: flex; flex-direction: column; }
+        .brand-name { font-size: 1.2rem; font-weight: 700; color: var(--primary-blue); }
+        .brand-tagline { font-size: 0.7rem; color: var(--text-light); }
+        .nav-menu { display: flex; align-items: center; gap: 8px; }
+        .nav-link { padding: 8px 16px; font-size: 0.95rem; font-weight: 500; color: var(--text-dark); border-radius: 8px; transition: all 0.2s ease; }
+        .nav-link:hover, .nav-link.active { color: var(--accent-cyan); background: rgba(6,182,212,0.1); }
+        .nav-cta { margin-left: 12px; }
+        .mobile-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; z-index: 1001; }
+        .mobile-toggle span { width: 25px; height: 2.5px; background: var(--text-dark); border-radius: 2px; transition: all 0.3s ease; }
+        .mobile-menu { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(10,36,99,0.98); z-index: 999; padding: 100px 30px 30px; opacity: 0; visibility: hidden; transition: all 0.3s ease; }
+        .mobile-menu.active { opacity: 1; visibility: visible; }
+        .mobile-menu .nav-link { display: block; padding: 15px 0; font-size: 1.1rem; color: white; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        @media (max-width: 1024px) { .nav-menu { display: none; } .mobile-toggle { display: flex; } .mobile-menu { display: block; } }
+
+        .page-header { background: var(--gradient-hero); padding: 140px 0 80px; text-align: center; position: relative; overflow: hidden; }
+        .page-header::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle at 20% 80%, rgba(6,182,212,0.15) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(59,130,246,0.15) 0%, transparent 50%); }
+        .page-header-content { position: relative; z-index: 2; }
+        .page-header h1 { color: white; margin-bottom: 16px; }
+        .breadcrumb { display: flex; align-items: center; justify-content: center; gap: 10px; color: rgba(255,255,255,0.7); font-size: 0.95rem; }
+        .breadcrumb a { color: rgba(255,255,255,0.7); }
+        .breadcrumb a:hover { color: var(--accent-cyan); }
+        .breadcrumb .current { color: var(--accent-cyan); }
+
+        /* Contact Section */
+        .contact-section { background: white; }
+        .contact-grid { display: grid; grid-template-columns: 1fr; gap: 50px; }
+        @media (min-width: 1024px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
+
+        .contact-form-card { background: var(--light-gray); border-radius: 20px; padding: 40px 32px; }
+        .form-title { font-size: 1.5rem; margin-bottom: 8px; }
+        .form-subtitle { color: var(--text-gray); margin-bottom: 28px; font-size: 0.95rem; }
+        .form-group { margin-bottom: 22px; }
+        .form-label { display: block; font-size: 0.92rem; font-weight: 600; color: var(--text-dark); margin-bottom: 8px; }
+        .form-input, .form-select, .form-textarea { width: 100%; padding: 14px 18px; border: 2px solid #e2e8f0; border-radius: 8px; font-family: 'Poppins', sans-serif; font-size: 0.95rem; color: var(--text-dark); background: white; transition: all 0.2s ease; outline: none; }
+        .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--accent-cyan); box-shadow: 0 0 0 4px rgba(6,182,212,0.1); }
+        .form-textarea { resize: vertical; min-height: 130px; }
+        .form-row { display: grid; grid-template-columns: 1fr; gap: 18px; }
+        @media (min-width: 500px) { .form-row { grid-template-columns: 1fr 1fr; } }
+
+        .contact-info-cards { display: flex; flex-direction: column; gap: 20px; }
+        .contact-info-card { background: var(--light-gray); border-radius: 16px; padding: 28px 24px; display: flex; align-items: flex-start; gap: 18px; transition: all 0.3s ease; }
+        .contact-info-card:hover { background: var(--soft-blue); transform: translateX(5px); }
+        .contact-info-icon { width: 54px; height: 54px; background: var(--gradient-primary); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem; flex-shrink: 0; }
+        .contact-info-content h4 { font-size: 1.05rem; margin-bottom: 6px; }
+        .contact-info-content p { font-size: 0.93rem; }
+        .contact-info-content a { color: var(--accent-cyan); font-weight: 500; }
+
+        .timings-card { background: var(--gradient-primary); border-radius: 20px; padding: 32px 28px; color: white; margin-top: 24px; }
+        .timings-title { font-size: 1.2rem; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+        .timing-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.15); }
+        .timing-row:last-child { border-bottom: none; }
+        .timing-day { font-weight: 500; }
+        .timing-time { color: rgba(255,255,255,0.85); }
+
+        .map-container { margin-top: 50px; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-lg); }
+        .map-container iframe { width: 100%; height: 400px; border: none; }
+
+        /* WhatsApp CTA */
+        .whatsapp-cta-section { background: linear-gradient(135deg, #25D366 0%, #128C7E 100%); padding: 60px 0; text-align: center; }
+        .whatsapp-cta-content h2 { color: white; font-size: 2rem; margin-bottom: 12px; }
+        .whatsapp-cta-content p { color: rgba(255,255,255,0.9); font-size: 1.1rem; margin-bottom: 28px; max-width: 500px; margin-left: auto; margin-right: auto; }
+        .whatsapp-btn-large { display: inline-flex; align-items: center; gap: 12px; background: white; color: #128C7E; padding: 18px 40px; border-radius: 50px; font-size: 1.15rem; font-weight: 700; transition: all 0.3s ease; text-decoration: none; }
+        .whatsapp-btn-large:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .whatsapp-btn-large i { font-size: 1.5rem; }
+
+        /* Footer */
+        .footer { background: #0a1628; color: white; padding: 70px 0 0; }
+        .footer-grid { display: grid; grid-template-columns: 1fr; gap: 40px; padding-bottom: 50px; }
+        @media (min-width: 600px) { .footer-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr 1.5fr; } }
+        .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+        .footer-logo { width: 48px; height: 48px; background: var(--gradient-accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+        .footer-brand-name { font-size: 1.3rem; font-weight: 700; }
+        .footer-about { color: rgba(255,255,255,0.7); font-size: 0.95rem; line-height: 1.7; margin-bottom: 24px; }
+        .footer-social { display: flex; gap: 12px; }
+        .social-link { width: 42px; height: 42px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1rem; transition: all 0.3s ease; }
+        .social-link:hover { background: var(--accent-cyan); transform: translateY(-3px); }
+        .footer-title { font-size: 1.1rem; font-weight: 600; margin-bottom: 24px; color: white; position: relative; padding-bottom: 12px; }
+        .footer-title::after { content: ''; position: absolute; bottom: 0; left: 0; width: 40px; height: 3px; background: var(--accent-cyan); border-radius: 2px; }
+        .footer-links li { margin-bottom: 12px; }
+        .footer-links a { color: rgba(255,255,255,0.7); font-size: 0.93rem; display: flex; align-items: center; gap: 8px; }
+        .footer-links a:hover { color: var(--accent-cyan); padding-left: 5px; }
+        .footer-contact-item { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 18px; }
+        .footer-contact-icon { width: 40px; height: 40px; background: rgba(6,182,212,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--accent-cyan); font-size: 0.9rem; flex-shrink: 0; }
+        .footer-contact-text { color: rgba(255,255,255,0.7); font-size: 0.93rem; line-height: 1.5; }
+        .footer-contact-text a { color: var(--accent-cyan); font-weight: 500; }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding: 24px 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+        .footer-copyright { color: rgba(255,255,255,0.6); font-size: 0.9rem; }
+        .footer-bottom-links { display: flex; gap: 24px; }
+        .footer-bottom-links a { color: rgba(255,255,255,0.6); font-size: 0.9rem; }
+        .footer-bottom-links a:hover { color: var(--accent-cyan); }
+
+        .whatsapp-float { position: fixed; bottom: 24px; right: 24px; z-index: 9999; }
+        .whatsapp-float-btn { width: 62px; height: 62px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.8rem; box-shadow: 0 4px 20px rgba(37,211,102,0.5); cursor: pointer; transition: all 0.3s ease; animation: whatsapp-pulse 2s ease-in-out infinite; border: none; text-decoration: none; }
+        @keyframes whatsapp-pulse { 0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.5); } 50% { box-shadow: 0 4px 30px rgba(37,211,102,0.8), 0 0 0 15px rgba(37,211,102,0.1); } }
+        .whatsapp-float-btn:hover { transform: scale(1.1); }
+        .whatsapp-tooltip { position: absolute; right: 72px; top: 50%; transform: translateY(-50%); background: white; padding: 12px 18px; border-radius: 8px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); white-space: nowrap; font-size: 0.9rem; font-weight: 500; color: var(--text-dark); opacity: 0; visibility: hidden; transition: all 0.3s ease; }
+        .whatsapp-float:hover .whatsapp-tooltip { opacity: 1; visibility: visible; }
+
+        .back-to-top { position: fixed; bottom: 96px; right: 28px; width: 46px; height: 46px; background: var(--primary-blue); color: white; border: none; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; cursor: pointer; opacity: 0; visibility: hidden; transition: all 0.3s ease; z-index: 999; box-shadow: var(--shadow-lg); }
+        .back-to-top.visible { opacity: 1; visibility: visible; }
+        .back-to-top:hover { background: var(--accent-cyan); transform: translateY(-3px); }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="navbar-brand"><div class="navbar-logo"><i class="fas fa-tooth"></i></div><div class="navbar-brand-text"><span class="brand-name">Shree Dental</span><span class="brand-tagline">Karjat | Dr. Sanket Bhoge</span></div></a>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="treatments.html" class="nav-link">Treatments</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li class="nav-cta"><a href="contact.html" class="btn btn-primary btn-sm">Book Appointment</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="../index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About Us</a><a href="services.html" class="nav-link">Services</a><a href="treatments.html" class="nav-link">Treatments</a><a href="gallery.html" class="nav-link">Gallery</a><a href="testimonials.html" class="nav-link">Testimonials</a><a href="blog.html" class="nav-link">Blog</a><a href="contact.html" class="nav-link active">Contact</a><a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:20px;">Book Appointment</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container page-header-content">
+            <h1 data-aos="fade-up">Contact Us</h1>
+            <div class="breadcrumb" data-aos="fade-up" data-aos-delay="100"><a href="../index.html">Home</a> <i class="fas fa-chevron-right"></i> <span class="current">Contact Us</span></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div data-aos="fade-right">
+                    <div class="contact-form-card">
+                        <h2 class="form-title">Book an Appointment</h2>
+                        <p class="form-subtitle">Fill out the form below and we'll get back to you shortly.</p>
+                        
+                        <form action="https://formspree.io/f/your-form-id" method="POST">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label">Full Name *</label>
+                                    <input type="text" name="name" class="form-input" placeholder="Enter your full name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Phone Number *</label>
+                                    <input type="tel" name="phone" class="form-input" placeholder="Enter your phone number" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label">Email Address</label>
+                                    <input type="email" name="email" class="form-input" placeholder="Enter your email address">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Service Required</label>
+                                    <select name="service" class="form-select">
+                                        <option value="">Select a service</option>
+                                        <option value="teeth-cleaning">Teeth Cleaning</option>
+                                        <option value="root-canal">Root Canal Treatment</option>
+                                        <option value="teeth-whitening">Teeth Whitening</option>
+                                        <option value="dental-implants">Dental Implants</option>
+                                        <option value="braces-aligners">Braces & Aligners</option>
+                                        <option value="smile-designing">Smile Designing</option>
+                                        <option value="crown-bridge">Crown & Bridge</option>
+                                        <option value="fillings">Dental Fillings</option>
+                                        <option value="extraction">Tooth Extraction</option>
+                                        <option value="pediatric">Pediatric Dentistry</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Preferred Date</label>
+                                <input type="date" name="date" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Your Message</label>
+                                <textarea name="message" class="form-textarea" placeholder="Describe your dental concern or question..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width:100%;">
+                                <i class="fas fa-calendar-check"></i> Book Appointment
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Timings Card -->
+                    <div class="timings-card" data-aos="fade-up" data-aos-delay="200">
+                        <h3 class="timings-title"><i class="far fa-clock"></i> Clinic Timings</h3>
+                        <div class="timing-row">
+                            <span class="timing-day">Monday - Friday</span>
+                            <span class="timing-time">10:00 AM - 8:00 PM</span>
+                        </div>
+                        <div class="timing-row">
+                            <span class="timing-day">Saturday</span>
+                            <span class="timing-time">10:00 AM - 5:00 PM</span>
+                        </div>
+                        <div class="timing-row">
+                            <span class="timing-day">Sunday</span>
+                            <span class="timing-time">10:00 AM - 2:00 PM</span>
+                        </div>
+                        <p style="color:rgba(255,255,255,0.7);font-size:0.88rem;margin-top:16px;"><i class="fas fa-info-circle"></i> Emergency cases accepted during clinic hours. Please call ahead.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div data-aos="fade-left">
+                    <h2 style="margin-bottom:8px;">Get in Touch</h2>
+                    <p style="margin-bottom:30px;">Have questions? Reach out to us through any of these channels.</p>
+
+                    <div class="contact-info-cards">
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-info-content">
+                                <h4>Clinic Address</h4>
+                                <p>Shree Dental Clinic, Karjat,<br>Raigad District, Maharashtra 410201</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-info-content">
+                                <h4>Phone Number</h4>
+                                <p><a href="tel:7219826001">7219826001</a></p>
+                                <p style="font-size:0.85rem;">Available during clinic hours</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon"><i class="fab fa-whatsapp"></i></div>
+                            <div class="contact-info-content">
+                                <h4>WhatsApp</h4>
+                                <p><a href="https://wa.me/917219826001" target="_blank">7219826001</a></p>
+                                <p style="font-size:0.85rem;">Quick responses guaranteed!</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-info-content">
+                                <h4>Email Address</h4>
+                                <p><a href="mailto:info@shreedentalkarjat.com">info@shreedentalkarjat.com</a></p>
+                                <p style="font-size:0.85rem;">We reply within 24 hours</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon"><i class="fas fa-globe"></i></div>
+                            <div class="contact-info-content">
+                                <h4>Social Media</h4>
+                                <p>Follow us on Facebook & Instagram<br>for dental tips and updates!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick WhatsApp Button -->
+                    <a href="https://wa.me/917219826001?text=Hello%20Shree%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="btn btn-whatsapp" style="width:100%;margin-top:20px;">
+                        <i class="fab fa-whatsapp"></i> Quick WhatsApp Booking
+                    </a>
+                </div>
+            </div>
+
+            <!-- Google Map -->
+            <div class="map-container" data-aos="fade-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d37907.454!2d73.47!3d18.91!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2a3f123456789%3A0x1234567890abcdef!2sKarjat%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Shree Dental Clinic Location Map"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp CTA Section -->
+    <section class="whatsapp-cta-section">
+        <div class="container" data-aos="zoom-in">
+            <div class="whatsapp-cta-content">
+                <h2><i class="fab fa-whatsapp"></i> Prefer WhatsApp?</h2>
+                <p>Send us a message on WhatsApp and get instant response from our team. It's quick, easy, and convenient!</p>
+                <a href="https://wa.me/917219826001?text=Hello%20Shree%20Dental%20Clinic%2C%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" class="whatsapp-btn-large">
+                    <i class="fab fa-whatsapp"></i> Chat on WhatsApp Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about-col">
+                    <div class="footer-brand"><div class="footer-logo"><i class="fas fa-tooth"></i></div><span class="footer-brand-name">Shree Dental Clinic</span></div>
+                    <p class="footer-about">Your trusted partner for comprehensive dental care in Karjat. Led by Dr. Sanket Bhoge, we combine expertise with compassion to deliver exceptional smiles.</p>
+                    <div class="footer-social"><a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-link"><i class="fab fa-instagram"></i></a><a href="#" class="social-link"><i class="fab fa-youtube"></i></a><a href="https://wa.me/917219826001" class="social-link"><i class="fab fa-whatsapp"></i></a></div>
+                </div>
+                <div class="footer-links-col"><h4 class="footer-title">Quick Links</h4><ul class="footer-links"><li><a href="../index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="treatments.html">Treatments</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+                <div class="footer-services-col"><h4 class="footer-title">Our Services</h4><ul class="footer-links"><li><a href="root-canal.html">Root Canal</a></li><li><a href="teeth-whitening.html">Teeth Whitening</a></li><li><a href="dental-implants.html">Dental Implants</a></li><li><a href="braces-aligners.html">Braces & Aligners</a></li><li><a href="smile-designing.html">Smile Designing</a></li><li><a href="services.html">All Services</a></li></ul></div>
+                <div class="footer-contact-col"><h4 class="footer-title">Contact Info</h4><div class="footer-contact-item"><div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div><p class="footer-contact-text">Shree Dental Clinic, Karjat, Raigad, Maharashtra 410201</p></div><div class="footer-contact-item"><div class="footer-contact-icon"><i class="fas fa-phone"></i></div><p class="footer-contact-text"><a href="tel:7219826001">7219826001</a></p></div><div class="footer-contact-item"><div class="footer-contact-icon"><i class="fab fa-whatsapp"></i></div><p class="footer-contact-text"><a href="https://wa.me/917219826001">WhatsApp: 7219826001</a></p></div><div class="footer-contact-item"><div class="footer-contact-icon"><i class="fas fa-envelope"></i></div><p class="footer-contact-text"><a href="mailto:info@shreedentalkarjat.com">info@shreedentalkarjat.com</a></p></div></div>
+            </div>
+            <div class="footer-bottom"><p class="footer-copyright">&copy; 2024 Shree Dental Clinic, Karjat. All Rights Reserved.</p><div class="footer-bottom-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-conditions.html">Terms & Conditions</a></div></div>
+        </div>
+    </footer>
+
+    <div class="whatsapp-float"><a href="https://wa.me/917219826001?text=Hello%20Shree%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="whatsapp-float-btn"><i class="fab fa-whatsapp"></i></a><div class="whatsapp-tooltip">Chat with us!</div></div>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>AOS.init({duration:800,easing:'ease-out',once:true,offset:100});const mobileToggle=document.getElementById('mobileToggle');const mobileMenu=document.getElementById('mobileMenu');mobileToggle.addEventListener('click',()=>{mobileMenu.classList.toggle('active');const spans=mobileToggle.querySelectorAll('span');if(mobileMenu.classList.contains('active')){spans[0].style.transform='rotate(45deg) translate(5px, 5px)';spans[1].style.opacity='0';spans[2].style.transform='rotate(-45deg) translate(5px, -5px)';}else{spans[0].style.transform='none';spans[1].style.opacity='1';spans[2].style.transform='none';}});document.querySelectorAll('.mobile-menu .nav-link').forEach(link=>link.addEventListener('click',()=>mobileMenu.classList.remove('active')));const backToTop=document.getElementById('backToTop');window.addEventListener('scroll',()=>{if(window.scrollY>500)backToTop.classList.add('visible');else backToTop.classList.remove('visible')});backToTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));</script>
+</body>
+</html>
